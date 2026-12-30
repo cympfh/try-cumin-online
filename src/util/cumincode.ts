@@ -1,5 +1,6 @@
 import { writable, derived } from "svelte/store";
-import wasm from "../../../cumin/Cargo.toml";
+import init, * as wasm from "../../../cumin/pkg/cumin.js";
+import { Version } from "../version";
 
 let compile = (_src) => {
   return null;
@@ -34,8 +35,9 @@ function decodeBase64(code) {
   return decodeURIComponent(escape(atob(code)));
 }
 
-wasm().then((module) => {
-  compile = module.compile;
+// The version is for browser caches.
+init({ module_or_path: `./build/cumin_bg.wasm?${Version}` }).then(() => {
+  compile = wasm.compile;
 
   var code = location.hash.slice(1);
   if (code) {

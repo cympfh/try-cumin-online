@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { compiled } from "../util/cumincode.ts";
+  import { compiled } from "../util/cumincode";
 </script>
 
 <textarea

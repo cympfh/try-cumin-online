@@ -4,8 +4,8 @@
   import SourceCode from "./components/SourceCode.svelte";
   import JsonCode from "./components/JsonCode.svelte";
   import Share from "./components/Share.svelte";
-  import { source, compiled } from "./util/cumincode.ts";
-  import { Version } from "./version.ts";
+  import { source, compiled } from "./util/cumincode";
+  import { Version } from "./version";
 </script>
 
 <svelte:head>
@@ -25,7 +25,7 @@
           <Share />
           <a
             class="button is-dark is-small"
-            href="http://cympfh.cc/cumin/"
+            href="https://cympfh.cc/cumin/"
             target="_blank"
           >
             <Icon data={book} />&nbsp; Learn Cumin</a
