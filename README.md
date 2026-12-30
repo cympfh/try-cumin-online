@@ -1,6 +1,6 @@
 # Try Cumin Online 🌿
 
-This `cumin` works as wasm on you browser.
+This `cumin` works as wasm in your browser.
 
 Check [cympfh.cc/try-cumin-online](https://cympfh.cc/try-cumin-online/).
 
@@ -10,11 +10,13 @@ Check [cympfh.cc/try-cumin-online](https://cympfh.cc/try-cumin-online/).
 
 `$GIT_ROOT/cumin` に cympfh/cumin があり,
 `$GIT_ROOT/try-cumin-online` にこれがあるとする.
+[wasm-pack](https://wasm-bindgen.github.io/wasm-pack/installer/) が必要.
 後者をカレントディレクトリにして,
 
 ```bash
-$ make build          # ../cumin をターゲットにした wasm ビルドを含む
-$ vim src/version.ts  # バージョンを合わせる
+$ npm install
+$ make build  # ../cumin をターゲットにした wasm ビルドを含む
 ```
 
-を実行. `make serve` で動作確認.
+を実行. バージョン表示は `../cumin/Cargo.toml` から取る.
+`make serve` で動作確認.

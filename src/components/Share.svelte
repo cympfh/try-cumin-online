@@ -1,7 +1,7 @@
 <script lang="ts">
   import Icon from "svelte-awesome";
   import { shareSquare } from "svelte-awesome/icons";
-  import { source } from "../util/cumincode.ts";
+  import { source } from "../util/cumincode";
 
   function share() {
     location.hash = "#" + encodeBase64($source);
